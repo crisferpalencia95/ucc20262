@@ -30,4 +30,8 @@ public class GestorDeAlertas {
             }
         }
     }
+
+    public void generateAlert(String mensaje) {
+        System.out.println("Alerta generada: " + mensaje);
+    }
 }

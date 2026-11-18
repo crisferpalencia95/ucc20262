@@ -2,33 +2,33 @@ package ProgramacionOOdj.ProyectoPOO;
 
 public class SistemaDeControl {
     private Ascensor ascensores;
-    private Piso[] pisos;
+    private Piso[] pisos = new Piso[10];
     private GestorDeAlertas gestorDeAlertas;
 
-    public SistemaDeControl(int cantidadPisos,Ascensor ascensores,GestorDeAlertas gestorDeAlertas) {
-        pisos = new Piso[cantidadPisos];
-        for (int i = 0; i < cantidadPisos; i++) {
-            pisos[i] = new Piso(i + 1, cantidadPisos);
+    public SistemaDeControl(int pisoactual, GestorDeAlertas gestorDeAlertas) {
+        for (int i = 1; i < pisos.length; i++) {
+            pisos[i] = new Piso(i + 1, pisos.length);
         }
-        this.ascensores = ascensores;
+        this.ascensores = new Ascensor(pisoactual, pisos.length);
         this.gestorDeAlertas = gestorDeAlertas;
     }
 
-    public void recibirSolicitud(int pisoDestino) {
-        BotonAscensor botonAscensor = new BotonAscensor(pisoDestino);
-        botonAscensor.presionar();
-        ascensores.detener();
+    public void recibirSolicitud(int piso) {
+        if (piso < 1 || piso > pisos.length) {
+            System.out.println("Piso inválido: " + piso);
+            return;
+        }
+        System.out.println("Solicitud recibida para el piso: " + piso);
+        ascensores.moverAscensor(piso);
     }
 
-    public void atenderSolicitud(int pisoDestino) {
-        ascensores.detener();
+    public void solicitarAscensorDesdePiso(int piso, int direccion) {
+        if (piso < 1 || piso > pisos.length) {
+            System.out.println("Piso inválido: " + piso);
+            return;
+        }
+        pisos[piso - 1].solicitarAscensor(direccion);
     }
 
-    public void seleccionarPiso(int pisoDestino) {
-        BotonAscensor botonAscensor = new BotonAscensor(pisoDestino);
-        botonAscensor.presionar();
-        ascensores.detener();
-        System.out.println("El ascensor se detiene en el piso " + pisoDestino + ".");
-    }
- 
+
 }

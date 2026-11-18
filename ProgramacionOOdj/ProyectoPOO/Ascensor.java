@@ -23,10 +23,6 @@ public class Ascensor {
         this.puerta = new Puerta();
         this.botonesAscensor = new BotonAscensor[PisoMaximo];
         this.cantidadBotones = 0;
-
-        for (int i = 0; i < PisoMaximo; i++) {
-            agregarBotonAscensor(new BotonAscensor(i + 1));
-        }
     }
 
     public void agregarBotonAscensor(BotonAscensor boton) {
@@ -35,19 +31,6 @@ public class Ascensor {
             cantidadBotones++;
         } else {
             System.out.println("No se pueden agregar más botones al ascensor.");
-        }
-    }
-
-    public void seleccionarDestino(int pisoDestino) {
-        if (pisoDestino < 1 || pisoDestino > PisoMaximo) {
-            System.out.println("Piso destino inválido.");
-            return;
-        }
-        for (int i = 0; i < cantidadBotones; i++) {
-            if (botonesAscensor[i].getPisoDestino() == pisoDestino) {
-                botonesAscensor[i].presionar();
-                break;
-            }
         }
     }
 

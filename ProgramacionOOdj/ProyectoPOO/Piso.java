@@ -8,10 +8,10 @@ public class Piso {
     public Piso(int numero, int pisoMaximo) {
         this.numero = numero;
         if (numero < pisoMaximo) {
-            botonSubir = new BotonPiso(numero);
+            botonSubir = new BotonPiso(false, true, numero);
         }
         if (numero > 1) {
-            botonBajar = new BotonPiso(numero);    
+            botonBajar = new BotonPiso(false, true, numero);
         }
     }
 

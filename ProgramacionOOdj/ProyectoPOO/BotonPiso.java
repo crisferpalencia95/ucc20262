@@ -3,8 +3,8 @@ package ProgramacionOOdj.ProyectoPOO;
 public class BotonPiso extends Boton {
     private int piso;
 
-    public BotonPiso(int piso) {
-        super();
+    public BotonPiso(boolean iluminado, boolean funcionando, int piso) {
+        super(iluminado, funcionando);
         this.piso = piso;
     }
 
@@ -22,8 +22,12 @@ public class BotonPiso extends Boton {
         System.out.println("El botón del piso " + piso + " ha sido presionado.");
     }
 
-    public int getPisoDestino() {
-        return piso;
+    public String toString() {
+        return "BotonPiso{" +
+                "piso=" + piso +
+                ", iluminar=" + iluminar +
+                ", funcionando=" + funcionando +
+                '}';
     }
 
 }
