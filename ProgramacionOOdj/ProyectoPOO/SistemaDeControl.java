@@ -19,6 +19,7 @@ public class SistemaDeControl {
             return;
         }
         System.out.println("Solicitud recibida para el piso: " + piso);
+        ascensores.cerrarPuerta();
         ascensores.moverAscensor(piso);
     }
 

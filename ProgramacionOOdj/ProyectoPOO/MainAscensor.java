@@ -6,9 +6,11 @@ public class MainAscensor {
         SistemaDeControl sistemaDeControl = new SistemaDeControl(1, gestorDeAlertas);
 
         // Simulación de solicitudes de ascensor desde diferentes pisos
-        sistemaDeControl.recibirSolicitud(3);
-        sistemaDeControl.recibirSolicitud(5);
-        sistemaDeControl.recibirSolicitud(2);
         sistemaDeControl.recibirSolicitud(7);
+
+        System.out.println("---Nueva Solicitud----");
+
+        sistemaDeControl.solicitarAscensorDesdePiso(7,1);
+        sistemaDeControl.recibirSolicitud(1);
     }
 }

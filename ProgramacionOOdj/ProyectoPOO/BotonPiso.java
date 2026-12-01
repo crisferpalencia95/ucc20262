@@ -17,9 +17,15 @@ public class BotonPiso extends Boton {
             System.out.println("El botón del piso " + piso + " está fallando y no puede ser presionado.");
             return;
         }
-        iluminarBoton();
-        emitirSonido();
         System.out.println("El botón del piso " + piso + " ha sido presionado.");
+        if(!iluminar) {
+            iluminarBoton();
+        }
+    }
+
+    public void iluminarBoton() {
+      iluminar = true;
+      System.out.println("El botón del piso " + piso + " está iluminado.");
     }
 
     public String toString() {

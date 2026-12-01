@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MainPelea",
+            "request": "launch",
+            "mainClass": "MainPelea",
+            "projectName": "ucc20262_663ae0dd"
+        },
+        {
+            "type": "java",
             "name": "MainAscensor",
             "request": "launch",
             "mainClass": "ProgramacionOOdj.ProyectoPOO.MainAscensor",
