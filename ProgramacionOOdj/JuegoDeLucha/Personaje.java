@@ -9,10 +9,10 @@ public class Personaje {
     private final int MAX_DANO = 30;
     private final int MIN_DANO = 10;
     private ListaDePoderes listaDePoderes = new ListaDePoderes();
-    private ArrayList<ListaDePoderes> seleccionados;
+    private ArrayList<Poderes> seleccionados;
 
 
-    public Personaje(String nombre, int puntosDeVida, ArrayList<ListaDePoderes> seleccionados) {
+    public Personaje(String nombre, int puntosDeVida, ArrayList<Poderes> seleccionados) {
         this.nombre = nombre;
         this.puntosDeVida = 100;
         ArrayList<Poderes> poderes = listaDePoderes.getPoderes();
@@ -31,11 +31,11 @@ public class Personaje {
         return puntosDeVida;
     }
 
-    public ArrayList<ListaDePoderes> getSeleccionados() {
+    public ArrayList<Poderes> getSeleccionados() {
         return seleccionados;
     }
     
-    public void atacar(Personaje oponente, ListaDePoderes poder) {
+    public void atacar(Personaje oponente, Poderes poder) {
         Random random = new Random();
         int dano = random.nextInt(MAX_DANO - MIN_DANO + 1) + MIN_DANO;
         oponente.recibirDano(dano);

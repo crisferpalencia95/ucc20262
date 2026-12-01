@@ -8,6 +8,13 @@
             "type": "java",
             "name": "MainPelea",
             "request": "launch",
+            "mainClass": "ProgramacionOOdj.JuegoDeLucha.MainPelea",
+            "projectName": "ucc20262_663ae0dd"
+        },
+        {
+            "type": "java",
+            "name": "MainPelea",
+            "request": "launch",
             "mainClass": "MainPelea",
             "projectName": "ucc20262_663ae0dd"
         },
