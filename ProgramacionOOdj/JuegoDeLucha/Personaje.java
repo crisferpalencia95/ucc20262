@@ -9,10 +9,10 @@ public class Personaje {
     private final int MAX_DANO = 30;
     private final int MIN_DANO = 10;
     private ListaDePoderes listaDePoderes = new ListaDePoderes();
-    private ArrayList<Poderes> seleccionados;
+    private ArrayList<Poderes> seleccionados = new ArrayList<>();
 
 
-    public Personaje(String nombre, int puntosDeVida, ArrayList<Poderes> seleccionados) {
+    public Personaje(String nombre) {
         this.nombre = nombre;
         this.puntosDeVida = 100;
         ArrayList<Poderes> poderes = listaDePoderes.getPoderes();

@@ -1,0 +1,129 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="akvBLF3fMn_yi6uWnKRT">
+    <mxGraphModel dx="2440" dy="1106" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-49" edge="1" parent="1" source="NFYpSIgkdHcc6-dbVkE6-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=diamondThin;endFill=0;endSize=16;" target="NFYpSIgkdHcc6-dbVkE6-43">
+          <mxGeometry relative="1" x="0.0087" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-63" connectable="0" parent="NFYpSIgkdHcc6-dbVkE6-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Agregacion" vertex="1">
+          <mxGeometry relative="1" x="0.0646" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-20" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="Personaje" vertex="1">
+          <mxGeometry height="284" width="300" x="50" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-21" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nombre : String&lt;div&gt;- puntosDeVida : int&lt;/div&gt;&lt;div&gt;- MAX_DANO: int&lt;/div&gt;&lt;div&gt;- MIN_DANO: int&lt;/div&gt;&lt;div&gt;- listaDePoderes: ListaDePoderes&lt;/div&gt;&lt;div&gt;- seleccionados : ArrayList&amp;lt;Poderes&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="94" width="300" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-22" parent="NFYpSIgkdHcc6-dbVkE6-20" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-23" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ atacar(oponente:Personaje,poder:Poderes): void" vertex="1">
+          <mxGeometry height="26" width="300" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-24" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ recibirDano(dano:int):void" vertex="1">
+          <mxGeometry height="26" width="300" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-25" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ estaVivo(): boolean" vertex="1">
+          <mxGeometry height="26" width="300" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-58" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getNombre: String" vertex="1">
+          <mxGeometry height="26" width="300" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-59" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getVida(): int" vertex="1">
+          <mxGeometry height="26" width="300" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-60" parent="NFYpSIgkdHcc6-dbVkE6-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getSeleccionados(): ArrayList&amp;lt;Poderes&amp;gt;" vertex="1">
+          <mxGeometry height="26" width="300" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-41" edge="1" parent="1" source="NFYpSIgkdHcc6-dbVkE6-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=diamondThin;endFill=0;endSize=16;" target="NFYpSIgkdHcc6-dbVkE6-20">
+          <mxGeometry relative="1" x="-0.0018" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-64" connectable="0" parent="NFYpSIgkdHcc6-dbVkE6-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Agregacion" vertex="1">
+          <mxGeometry relative="1" x="-0.1369" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-27" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" value="Poderes" vertex="1">
+          <mxGeometry height="130" width="300" x="510" y="596" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-28" parent="NFYpSIgkdHcc6-dbVkE6-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nombre : String&lt;div&gt;- id : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="44" width="300" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-29" parent="NFYpSIgkdHcc6-dbVkE6-27" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-31" parent="NFYpSIgkdHcc6-dbVkE6-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getNombre():String" vertex="1">
+          <mxGeometry height="26" width="300" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-32" parent="NFYpSIgkdHcc6-dbVkE6-27" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getId(): int" vertex="1">
+          <mxGeometry height="26" width="300" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-40" edge="1" parent="1" source="NFYpSIgkdHcc6-dbVkE6-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=diamondThin;startFill=1;strokeWidth=1;startSize=16;endSize=6;endArrow=none;endFill=0;" target="NFYpSIgkdHcc6-dbVkE6-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-61" connectable="0" parent="NFYpSIgkdHcc6-dbVkE6-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Compocision" vertex="1">
+          <mxGeometry relative="1" x="-0.2687" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-42" edge="1" parent="1" source="NFYpSIgkdHcc6-dbVkE6-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=diamondThin;endFill=1;endSize=16;" target="NFYpSIgkdHcc6-dbVkE6-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-62" connectable="0" parent="NFYpSIgkdHcc6-dbVkE6-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Composicion" vertex="1">
+          <mxGeometry relative="1" x="-0.1639" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-33" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="ListaDePoderes" vertex="1">
+          <mxGeometry height="86" width="300" x="510" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-34" parent="NFYpSIgkdHcc6-dbVkE6-33" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- poderes : ArrayList&amp;lt;Poderes&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="26" width="300" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-35" parent="NFYpSIgkdHcc6-dbVkE6-33" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-38" parent="NFYpSIgkdHcc6-dbVkE6-33" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getPoderes() : ArrayList&amp;lt;Poderes&amp;gt;" vertex="1">
+          <mxGeometry height="26" width="300" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-43" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="JuegoLucha" vertex="1">
+          <mxGeometry height="146" width="330" x="35" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-44" parent="NFYpSIgkdHcc6-dbVkE6-43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- jugador1 : Personaje&lt;div&gt;- jugador2 : Personaje&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="34" width="330" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-45" parent="NFYpSIgkdHcc6-dbVkE6-43" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="330" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-46" parent="NFYpSIgkdHcc6-dbVkE6-43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ atacar(oponente:Personaje,poder:Poderes): void" vertex="1">
+          <mxGeometry height="26" width="330" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-47" parent="NFYpSIgkdHcc6-dbVkE6-43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ iniciarPelea(): void" vertex="1">
+          <mxGeometry height="26" width="330" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-48" parent="NFYpSIgkdHcc6-dbVkE6-43" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ turno(atacante: Personaje, defensor: Personaje): void" vertex="1">
+          <mxGeometry height="26" width="330" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-56" edge="1" parent="1" source="NFYpSIgkdHcc6-dbVkE6-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitX=0.462;exitY=1.037;exitDx=0;exitDy=0;exitPerimeter=0;" target="NFYpSIgkdHcc6-dbVkE6-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-57" edge="1" parent="1" source="NFYpSIgkdHcc6-dbVkE6-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="NFYpSIgkdHcc6-dbVkE6-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-50" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#a0522d;fontColor=#ffffff;strokeColor=#6D1F00;" value="MainPelear" vertex="1">
+          <mxGeometry height="60" width="300" x="-370" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-52" parent="NFYpSIgkdHcc6-dbVkE6-50" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="NFYpSIgkdHcc6-dbVkE6-53" parent="NFYpSIgkdHcc6-dbVkE6-50" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ atacar(oponente:Personaje,poder:Poderes): void" vertex="1">
+          <mxGeometry height="26" width="300" y="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
