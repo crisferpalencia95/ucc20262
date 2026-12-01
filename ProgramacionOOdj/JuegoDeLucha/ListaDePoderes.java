@@ -1,3 +1,6 @@
+package ProgramacionOOdj.JuegoDeLucha;
+import java.util.ArrayList;
+
 public class ListaDePoderes {
 
     private ArrayList<Poder> poderes = new ArrayList<>();

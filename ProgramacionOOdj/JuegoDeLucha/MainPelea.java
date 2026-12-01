@@ -1,3 +1,4 @@
+package ProgramacionOOdj.JuegoDeLucha;
 import java.util.ArrayList;
 
 public class MainPelea {
